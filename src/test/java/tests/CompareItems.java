@@ -21,5 +21,8 @@ public class CompareItems extends BaseTest {
         homePage.returnHomePage();
         homePage.addItemToCompareList(1);
         homePage.addItemToCompareList(2);
+        Assert.assertTrue(
+            driver.findElement(By.cssSelector("[data-ui-id='message-success']")).getText().contains("You added product"),"Product not added to compare list"
+        );
     }
 }
